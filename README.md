@@ -92,8 +92,8 @@ Y trabaja **por fases**: analiza → diseña → construye → prueba → cierra
 ## 🎬 Videos: Joule For Developers
 
 De SAP Developers:
-
-- [Agentic Loop con Joule y el ADT MCP Server](https://www.youtube.com/watch?v=xg0Dt1oBdgs) ⭐ empieza por este
+- [SAP CodeJam en México - ABAP Cloud + Joule en acción - Mundo Abaper - Sandra Solís] (https://youtu.be/vyEm1M_3AGg?si=lKQ2Xm53Gd8PPCpy) ⭐ empieza por este
+- [Agentic Loop con Joule y el ADT MCP Server](https://www.youtube.com/watch?v=xg0Dt1oBdgs) 
 - [Explicar código con Joule](https://www.youtube.com/watch?v=DpJmJO6LaKc)
 - [Crear ABAP Unit con Joule](https://www.youtube.com/watch?v=KQh036sLdbQ)
 - [Chat de documentación](https://www.youtube.com/watch?v=JMAbJDoYy-k)
