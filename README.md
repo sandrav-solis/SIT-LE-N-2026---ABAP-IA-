@@ -89,7 +89,7 @@ Y trabaja **por fases**: analiza → diseña → construye → prueba → cierra
 - El ADT MCP Server es **experimental**. SAP da soporte a sus herramientas MCP con licencia de Joule for Developers.
 - La IA se equivoca: **tú revisas y tú decides**.
 
-## 🎬 Videos
+## 🎬 Videos: Joule For Developers
 
 De SAP Developers:
 
@@ -100,7 +100,7 @@ De SAP Developers:
 - [Generador RAP en VS Code](https://www.youtube.com/watch?v=M-1OB1BVqZs)
 - [Autocompletado predictivo](https://www.youtube.com/watch?v=pCZye3cYYME)
 
-## 📚 Para seguir aprendiendo
+## 📚 Para seguir aprendiendo sobre Joule for Developers
 
 - [RAP130: apps Fiori con ABAP Cloud y agentes de IA](https://github.com/SAP-samples/abap-platform-rap130)
 - [Tutorial: ABAP Development Tools for VS Code](https://developers.sap.com/tutorials/abap-environment-adt-vscode)
@@ -112,5 +112,3 @@ De SAP Developers:
 Los ejercicios se validaron parcialmente en un simulador local y aún no se han ejecutado completos en un sistema SAP. Los menús y nombres de herramientas pueden cambiar según tu versión. ¿Encontraste algo distinto? Abre un **Issue** y lo mejoramos juntos.
 
 ---
-
-**¿Qué le vas a pedir tú a la IA el lunes?** 😉
