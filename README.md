@@ -23,7 +23,9 @@ flowchart LR
 - **Python 3**, solo si vas a usar Codex o Claude Code.
 - Un sistema ABAP de **desarrollo o aprendizaje**:
   - **S/4HANA 2025 o superior**, por RFC. También necesitas SAP GUI.
-  - **SAP BTP ABAP environment** o trial, por HTTP. Revisa la [disponibilidad de los trials](https://community.sap.com/t5/technology-blog-posts-by-sap/sap-trial-environments-current-availability/ba-p/14530369).
+  - **SAP BTP ABAP environment** o trial, por HTTP:
+  - [Create an SAP BTP ABAP Environment Trial User](https://developers.sap.com/tutorials/abap-environment-trial-onboarding)
+  - [Revisa la disponibilidad de los trials](https://community.sap.com/t5/technology-blog-posts-by-sap/sap-trial-environments-current-availability/ba-p/14530369).
 
 ¿No tienes sistema todavía? Las guías explican cómo crear tu cuenta trial. Mientras tanto, mira los [videos](#-videos).
 
@@ -92,7 +94,8 @@ Y trabaja **por fases**: analiza → diseña → construye → prueba → cierra
 
 De SAP Developers:
 
-- [Agentic Loop con Joule y el ADT MCP Server](https://www.youtube.com/watch?v=xg0Dt1oBdgs) ⭐ empieza por este
+- [SAP CodeJam en México - ABAP Cloud + Joule en acción - Mundo Abaper - Sandra Solís](https://youtu.be/vyEm1M_3AGg?si=h-q9qd6FmoNyP1j4) ⭐ empieza por este
+- [Agentic Loop con Joule y el ADT MCP Server](https://www.youtube.com/watch?v=xg0Dt1oBdgs) 
 - [Explicar código con Joule](https://www.youtube.com/watch?v=DpJmJO6LaKc)
 - [Crear ABAP Unit con Joule](https://www.youtube.com/watch?v=KQh036sLdbQ)
 - [Chat de documentación](https://www.youtube.com/watch?v=JMAbJDoYy-k)
