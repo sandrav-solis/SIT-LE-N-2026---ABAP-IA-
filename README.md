@@ -1,5 +1,7 @@
 # ABAP + IA: Desarrolla más, escribe menos 🚀
 
+[Presentación en PDF] (https://github.com/sandrav-solis/SIT-LE-N-2026---ABAP-IA-/blob/main/ABAP-IA-SIT-Leon-2026.pdf)
+
 Materiales de la charla en **SAP Inside Track México · León 2026**.
 
 Aquí no vienes a arreglar nada: vienes a **conectar tu IA, copiar, pegar y experimentar**. 😄
@@ -95,6 +97,7 @@ Y trabaja **por fases**: analiza → diseña → construye → prueba → cierra
 De SAP Developers:
 
 - [SAP CodeJam en México - ABAP Cloud + Joule en acción - Mundo Abaper - Sandra Solís](https://youtu.be/vyEm1M_3AGg?si=h-q9qd6FmoNyP1j4) ⭐ empieza por este
+- [Joule For Developers by Dominica SAP Developers](https://www.youtube.com/watch?v=6JeU5PW5y6I&list=PL6RpkC85SLQC3HBShmlMaPu_nL--4f20z&index=33)
 - [Agentic Loop con Joule y el ADT MCP Server](https://www.youtube.com/watch?v=xg0Dt1oBdgs) 
 - [Explicar código con Joule](https://www.youtube.com/watch?v=DpJmJO6LaKc)
 - [Crear ABAP Unit con Joule](https://www.youtube.com/watch?v=KQh036sLdbQ)
